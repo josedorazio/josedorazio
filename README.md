@@ -12,9 +12,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-## 👋 About Me!
+## Hey there! I'm Jose👋
 
-I'm Jose. Mechanical Engineer and Data Scientist working at the intersection of data, code, and business.👋
+Data Engineer working at the intersection of data, code, and business.👋
 
 - 🔎 Analyzing complex datasets to drive insights and decisions
 - 🧠 Building machine learning models for real-world use cases
@@ -23,14 +23,14 @@ I'm Jose. Mechanical Engineer and Data Scientist working at the intersection of 
 
 ### Projects 📚 
 
-Welcome to my portfolio, where I showcase my [projects](https://github.com/josedorazio/Portfolio-Guide).
+You can checkout my [projects](https://github.com/josedorazio/Portfolio).
 
 ### Tools 🛠️
-
-  Languages: Python, SQL, C
-  Databases: MySQL, PostgreSQP
-  Visualization: Tableau, PowerBI
+ -   Languages: Python, SQL, C
+ -  Databases: PostgreSQL, DBT
+ -  Visualization: Tableau, Streamlit
 
 ### Connect with Me 👋🏻 
--  [Linkedin](https://www.linkedin.com/in/josedorazio/)
+- [Blog](https://www.josedorazio.com/) 
+- [Linkedin](https://www.linkedin.com/in/josedorazio/) 
 
