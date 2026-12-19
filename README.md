@@ -1,36 +1,44 @@
-<!--
-**josedorazio/josedorazio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## José D'Orazio — Analytics Engineer
 
-Here are some ideas to get you started:
+I build analytics backends clients can trust: SQL modelling with dbt,
+Databricks lakehouses, and Power BI dashboards on top of tested data.
+Remote and async, in Spanish, English or German (C1).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-## Hey there! I'm Jose👋
+**Currently:** Analytics Engineer on a SQL Server → Databricks migration (HP,
+via Between). Previously dbt + FastAPI data products at Aily Labs.
+Open to remote contract / freelance analytics-engineering work.
 
-Data Engineer working at the intersection of data, code, and business.👋
+### Selected projects
 
-- 🔎 Analyzing complex datasets to drive insights and decisions
-- 🧠 Building machine learning models for real-world use cases
-- 📊 Designing dashboards and visualizations that tell compelling stories
-- ⚙️ Developing smart data systems and ETL pipelines
+**Analytics engineering (dbt · SQL · BI)**
+- [Northstar Retail Analytics](https://github.com/josedorazio/northstar-retail-analytics) —
+  raw transactions → tested dbt marts → Streamlit & Power BI on the same tables.
+  PostgreSQL · dbt · Streamlit · Power BI
 
-### Projects 📚 
+**Data platforms (Databricks · lakehouse)**
+- [Azure Databricks Medallion Lakehouse](https://github.com/josedorazio/azure-databricks-medallion-lakehouse) —
+  Auto Loader ingestion, silver cleaning, gold star schema (SCD1/SCD2),
+  DLT expectations, Unity Catalog. Azure Databricks · PySpark · Delta Lake
 
-You can checkout my [projects](https://github.com/josedorazio/Portfolio).
+**Machine learning & backend**
+- [TFM Housing Hacker](https://github.com/josedorazio/tfm-housing-hacker) —
+  master's thesis: spotting undervalued housing in Madrid. Python · scikit-learn · Streamlit
+- [FastAPI backend](https://github.com/josedorazio/fastapi) —
+  production-style REST API: JWT auth, Alembic migrations, Docker, tests.
 
-### Tools 🛠️
- -   Languages: Python, SQL, C
- -  Databases: PostgreSQL, DBT
- -  Visualization: Tableau, Streamlit
+**42 School (C fundamentals)**
+[FdF](https://github.com/josedorazio/fdf_wireframe) ·
+[Push Swap](https://github.com/josedorazio/push_swap) ·
+[Pipex](https://github.com/josedorazio/pipex) ·
+[Get Next Line](https://github.com/josedorazio/get_next_line) ·
+[Ft_printf](https://github.com/josedorazio/ft_printf) ·
+[Libft](https://github.com/josedorazio/libft)
 
-### Connect with Me 👋🏻 
-- [Blog](https://www.josedorazio.com/) 
-- [Linkedin](https://www.linkedin.com/in/josedorazio/) 
+### Stack
+SQL · dbt · PostgreSQL · Databricks · PySpark · Python · Power BI/DAX · FastAPI · Docker
 
+Background: Mechanical Engineering (TU Berlin) · Master's in Big Data / Data
+Science / AI (UCM) · 42 Network core curriculum
+
+### Contact
+[LinkedIn](https://www.linkedin.com/in/josedorazio/) · [josedorazio.com](https://josedorazio.com)
