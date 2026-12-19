@@ -21,7 +21,7 @@
 - 📊 **Dashboards too:** Power BI and Streamlit reading from the *same* tested tables, so the numbers always match
 - 🤝 **Open to:** remote contract / freelance analytics-engineering work — async-friendly, any timezone
 - 💬 **Ask me about:** dbt, dimensional modelling, Databricks, or why your dashboard numbers don't add up
-- ⚡ **Fun fact:** mechanical engineer by training (TU Berlin), data engineer by obsession — after the pipelines go green, you'll find me dancing or at the gym 💃🏋️
+- ⚡ **Fun fact:** mechanical engineer (Technische Universität Berlin), data engineer by obsession — after the pipelines go green, you'll find me dancing or at the gym 💃🏋️
 
 ---
 
@@ -72,7 +72,7 @@
 ### 🎓 Education
 
 - 🎓 **Master's** in Big Data, Data Science & AI — Universidad Complutense de Madrid (UCM)
-- 🎓 **Bachelor's** in Mechanical Engineering — TU Berlin
+- 🎓 **Bachelor's** in Mechanical Engineering — Technische Universität Berlin
 - 🧱 **42 Network** — core curriculum
 
 ---
