@@ -68,7 +68,11 @@
 - **BI:** Power BI / DAX · Streamlit · Tableau
 - **Languages:** 🇪🇸 Spanish (native) · 🇬🇧 English (fluent) · 🇩🇪 German (C1)
 
-🎓 Mechanical Engineering (TU Berlin) · Master's in Big Data, Data Science & AI (UCM) · 42 Network core curriculum
+### 🎓 Education
+
+- 🎓 **Master's** in Big Data, Data Science & AI — Universidad Complutense de Madrid (UCM)
+- 🎓 **Bachelor's** in Mechanical Engineering — TU Berlin
+- 🧱 **42 Network** — core curriculum
 
 ---
 
