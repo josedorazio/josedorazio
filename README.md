@@ -39,6 +39,7 @@
 
 <br>
 
+[Philosophers](https://github.com/josedorazio/philosophers) ·
 [FdF Wireframe](https://github.com/josedorazio/fdf_wireframe) ·
 [Push Swap](https://github.com/josedorazio/push_swap) ·
 [Pipex](https://github.com/josedorazio/pipex) ·
