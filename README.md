@@ -64,9 +64,9 @@
 </p>
 
 - **Data:** SQL · dbt · PostgreSQL · Databricks · PySpark · dimensional modelling · data quality
-- **Code:** Python · FastAPI · Alembic · Docker · Git · R
+- **Code:** Python · FastAPI · Alembic · Docker · Git
 - **BI:** Power BI / DAX · Streamlit · Tableau
-- **Languages:** 🇪🇸 Spanish (native) · 🇬🇧 English (fluent) · 🇩🇪 German (C1)
+- **Languages:** 🗣️ Spanish (native) · English (fluent) · German (C1)
 
 ### 🎓 Education
 
