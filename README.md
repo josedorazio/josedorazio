@@ -1,44 +1,80 @@
-## José D'Orazio — Analytics Engineer
+<h1 align="center">Hey there! I'm Jose 👋</h1>
 
-I build analytics backends clients can trust: SQL modelling with dbt,
-Databricks lakehouses, and Power BI dashboards on top of tested data.
-Remote and async, in Spanish, English or German (C1).
+<p align="center">
+  <b>Analytics Engineer</b> working at the intersection of data, code, and business 📊⚙️<br>
+  I turn messy raw data into tested models and dashboards people actually trust —<br>
+  and I do it remote, async, in Spanish, English or German (C1) 🌍
+</p>
 
-**Currently:** Analytics Engineer on a SQL Server → Databricks migration (HP,
-via Between). Previously dbt + FastAPI data products at Aily Labs.
-Open to remote contract / freelance analytics-engineering work.
+<p align="center">
+  <a href="https://www.linkedin.com/in/josedorazio/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://josedorazio.com"><img src="https://img.shields.io/badge/Website-josedorazio.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+</p>
 
-### Selected projects
+---
 
-**Analytics engineering (dbt · SQL · BI)**
-- [Northstar Retail Analytics](https://github.com/josedorazio/northstar-retail-analytics) —
-  raw transactions → tested dbt marts → Streamlit & Power BI on the same tables.
-  PostgreSQL · dbt · Streamlit · Power BI
+### ⚡ Jose in 10 seconds
 
-**Data platforms (Databricks · lakehouse)**
-- [Azure Databricks Medallion Lakehouse](https://github.com/josedorazio/azure-databricks-medallion-lakehouse) —
-  Auto Loader ingestion, silver cleaning, gold star schema (SCD1/SCD2),
-  DLT expectations, Unity Catalog. Azure Databricks · PySpark · Delta Lake
+- 🔭 **Currently:** Analytics Engineer on a **SQL Server → Databricks migration** at HP (via Between)
+- 🏗️ **Before that:** dbt models + FastAPI data products at **Aily Labs** — 10+ fact tables, 20+ API endpoints, ~20 sources integrated
+- 🧠 **My thing:** analytics backends that don't break — modelled, tested, documented, reconciled
+- 📊 **Dashboards too:** Power BI and Streamlit reading from the *same* tested tables, so the numbers always match
+- 🤝 **Open to:** remote contract / freelance analytics-engineering work — async-friendly, any timezone
+- 💬 **Ask me about:** dbt, dimensional modelling, Databricks, or why your dashboard numbers don't add up
+- ⚡ **Fun fact:** mechanical engineer by training (TU Berlin), data engineer by obsession — after the pipelines go green, you'll find me dancing or at the gym 💃🏋️
 
-**Machine learning & backend**
-- [TFM Housing Hacker](https://github.com/josedorazio/tfm-housing-hacker) —
-  master's thesis: spotting undervalued housing in Madrid. Python · scikit-learn · Streamlit
-- [FastAPI backend](https://github.com/josedorazio/fastapi) —
-  production-style REST API: JWT auth, Alembic migrations, Docker, tests.
+---
 
-**42 School (C fundamentals)**
-[FdF](https://github.com/josedorazio/fdf_wireframe) ·
+### 🚀 Selected projects
+
+| Project | What I built | Stack |
+|---|---|---|
+| ⭐ [**Northstar Retail Analytics**](https://github.com/josedorazio/northstar-retail-analytics) | End-to-end sales modelling: raw transactions → tested dbt marts → Streamlit **and** Power BI on the same tables | PostgreSQL · dbt · Streamlit · Power BI |
+| 🏞️ [**Azure Databricks Medallion Lakehouse**](https://github.com/josedorazio/azure-databricks-medallion-lakehouse) | Automated medallion pipeline: Auto Loader ingestion, silver cleaning, gold star schema with SCD1/SCD2, DLT quality expectations, Unity Catalog governance | Azure Databricks · PySpark · Delta Lake |
+| 🏡 [**TFM Housing Hacker**](https://github.com/josedorazio/tfm-housing-hacker) | My master's thesis: machine learning + an interactive app to spot undervalued housing in Madrid before everyone else does | Python · scikit-learn · Streamlit |
+| 🔌 [**FastAPI Backend**](https://github.com/josedorazio/fastapi) | Production-style REST API with JWT auth, Alembic migrations, Docker and tests — because data products need an API too | FastAPI · PostgreSQL · Docker |
+
+<details>
+<summary>🧱 <b>42 School — where the C fundamentals come from</b> (click to expand)</summary>
+
+<br>
+
+[FdF Wireframe](https://github.com/josedorazio/fdf_wireframe) ·
 [Push Swap](https://github.com/josedorazio/push_swap) ·
 [Pipex](https://github.com/josedorazio/pipex) ·
 [Get Next Line](https://github.com/josedorazio/get_next_line) ·
 [Ft_printf](https://github.com/josedorazio/ft_printf) ·
 [Libft](https://github.com/josedorazio/libft)
 
-### Stack
-SQL · dbt · PostgreSQL · Databricks · PySpark · Python · Power BI/DAX · FastAPI · Docker
+</details>
 
-Background: Mechanical Engineering (TU Berlin) · Master's in Big Data / Data
-Science / AI (UCM) · 42 Network core curriculum
+---
 
-### Contact
-[LinkedIn](https://www.linkedin.com/in/josedorazio/) · [josedorazio.com](https://josedorazio.com)
+### 🛠️ Tools I actually use
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" alt="dbt">
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+</p>
+
+- **Data:** SQL · dbt · PostgreSQL · Databricks · PySpark · dimensional modelling · data quality
+- **Code:** Python · FastAPI · Alembic · Docker · Git · R
+- **BI:** Power BI / DAX · Streamlit · Tableau
+- **Languages:** 🇪🇸 Spanish (native) · 🇬🇧 English (fluent) · 🇩🇪 German (C1)
+
+🎓 Mechanical Engineering (TU Berlin) · Master's in Big Data, Data Science & AI (UCM) · 42 Network core curriculum
+
+---
+
+### 📫 Connect with me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/josedorazio/) — fastest way to reach me
+- 🌐 [josedorazio.com](https://josedorazio.com)
+
+<p align="center"><i>Good data, tested models, dashboards that match. That's the whole pitch.</i> ✨</p>
