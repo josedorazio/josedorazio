@@ -21,7 +21,7 @@
 - 📊 **Dashboards too:** Power BI and Streamlit reading from the *same* tested tables, so the numbers always match
 - 🤝 **Open to:** remote contract / freelance analytics-engineering work — async-friendly, any timezone
 - 💬 **Ask me about:** dbt, dimensional modelling, Databricks, or why your dashboard numbers don't add up
-- ⚡ **Fun fact:** mechanical engineer (Technische Universität Berlin), data engineer by obsession — after the pipelines go green, you'll find me dancing or at the gym 💃🏋️
+- ⚡ **Fun fact:** mechanical engineer (Technische Universität Berlin), analytics engineer by obsession — after the pipelines go green, you'll find me dancing or at the gym 💃🏋️
 
 ---
 
@@ -29,7 +29,7 @@
 
 | Project | What I built | Stack |
 |---|---|---|
-| ⭐ [**Northstar Retail Analytics**](https://github.com/josedorazio/northstar-retail-analytics) | End-to-end sales modelling: raw transactions → tested dbt marts → Streamlit **and** Power BI on the same tables | PostgreSQL · dbt · Streamlit · Power BI |
+| ⭐ [**Northstar Retail Analytics**](https://github.com/josedorazio/northstar-retail-analytics) | Finished proof piece: 541,909 raw transaction lines → tested dbt marts (32 checks, revenue reconciled to the penny) → Streamlit **and** Power BI on the same tables. £9.7m net sales, 19,865 orders modelled | PostgreSQL · dbt · Streamlit · Power BI |
 | 🏞️ [**Azure Databricks Medallion Lakehouse**](https://github.com/josedorazio/azure-databricks-medallion-lakehouse) | Automated medallion pipeline: Auto Loader ingestion, silver cleaning, gold star schema with SCD1/SCD2, DLT quality expectations, Unity Catalog governance | Azure Databricks · PySpark · Delta Lake |
 | 🏡 [**TFM Housing Hacker**](https://github.com/josedorazio/tfm-housing-hacker) | My master's thesis: machine learning + an interactive app to spot undervalued housing in Madrid before everyone else does | Python · scikit-learn · Streamlit |
 | 🔌 [**FastAPI Backend**](https://github.com/josedorazio/fastapi) | Production-style REST API with JWT auth, Alembic migrations, Docker and tests — because data products need an API too | FastAPI · PostgreSQL · Docker |
@@ -80,6 +80,6 @@
 ### 📫 Connect with me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/josedorazio/) — fastest way to reach me
-- 🌐 [josedorazio.com](https://josedorazio.com)
+- 🌐 [Blog / website — josedorazio.com](https://josedorazio.com) — projects, writing and the long version of the pitch
 
 <p align="center"><i>Good data, tested models, dashboards that match. That's the whole pitch.</i> ✨</p>
